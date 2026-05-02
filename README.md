@@ -17,7 +17,7 @@
   <a href="mailto:jhonelyolayagarcia@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contacto-e91e63?style=flat&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/TU_USUARIO">
+  <a href="https://github.com/jhonely19">
     <img src="https://img.shields.io/badge/GitHub-Perfil-8e24aa?style=flat&logo=github&logoColor=white"/>
   </a>
 </p>
