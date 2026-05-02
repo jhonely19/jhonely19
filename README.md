@@ -92,6 +92,9 @@
 <td align="center">
 <img src="https://skillicons.dev/icons?i=vscode" width="50"/><br><b style="color:#c2185b;">VS Code</b>
 </td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=python" width="50"/><br><b style="color:#8e24aa;">Python</b>
+</td>
 
 <td align="center">
 <img src="https://skillicons.dev/icons?i=windows" width="50"/><br><b style="color:#8e24aa;">Windows</b>
