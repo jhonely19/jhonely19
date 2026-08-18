@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f8bbd0,25:f48fb1,50:ce93d8,75:f48fb1,100:f8bbd0&height=110&section=header&text=Hola%20soy%20Jhonely&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlign=50&fontAlignY=50"/>
 </p>
 
-<p align="center">
+<p align="center``">
   <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="55">
 </p>
 
@@ -45,64 +45,6 @@
 
 ---
 
-## 🚀 <span style="color:#c2185b;">Tecnologías y Herramientas</span>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" width="50"/><br><b style="color:#8e24aa;">JavaScript</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=php" width="50"/><br><b style="color:#c2185b;">PHP</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=html" width="50"/><br><b style="color:#8e24aa;">HTML</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=css" width="50"/><br><b style="color:#c2185b;">CSS</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mysql" width="50"/><br><b style="color:#8e24aa;">MySQL</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=dart" width="50"/><br><b style="color:#c2185b;">Dart</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=flutter" width="50"/><br><b style="color:#8e24aa;">Flutter</b>
-</td>
-</tr>
-
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="50"/><br><b style="color:#c2185b;">Git</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=github" width="50"/><br><b style="color:#8e24aa;">GitHub</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vscode" width="50"/><br><b style="color:#c2185b;">VS Code</b>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=python" width="50"/><br><b style="color:#8e24aa;">Python</b>
-</td>
-
-<td align="center">
-<img src="https://skillicons.dev/icons?i=windows" width="50"/><br><b style="color:#8e24aa;">Windows</b>
-</td>
-</tr>
-</table>
-
-</div>
 
 ---
 
