@@ -10,7 +10,6 @@
 <!-- MENOS ESPACIO -->
 <h3 align="center" style="margin-top:-10px;">
 <span style="color:#ad1457;">💻 Software Engineering Student</span> | 
-<span style="color:#6a1b9a;">Backend • Web • Mobile</span> 🚀
 </h3>
 
 <p align="center">
@@ -29,9 +28,6 @@
 <img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="320px" style="border-radius:15px; box-shadow:0px 4px 12px rgba(233,30,99,0.3);">
 
 🎓 Estudiante de <b style="color:#c2185b;">Ingeniería de Software con IA</b> en SENATI  
-💡 Enfocada en <b style="color:#8e24aa;">backend, desarrollo web y mobile</b>  
-📱 Aprendiendo <b style="color:#c2185b;">Flutter</b>  
-🗄️ Experiencia en <b style="color:#8e24aa;">bases de datos y lógica de negocio</b>  
 🚀 Desarrollo de <b style="color:#c2185b;">proyectos académicos y personales</b>  
 📊 Mejorando en <b style="color:#8e24aa;">arquitectura de software</b>  
 
@@ -42,8 +38,6 @@
     ✨ "La constancia transforma el aprendizaje en éxito." ✨
   </span>
 </p>
-
----
 
 
 ---
